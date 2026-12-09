@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">Cálculo Pro</string>
+    <string name="credits_header">CRÉDITOS</string>
+    <string name="credits_developer">App desarrollada por Sunny Chang</string>
+    <string name="credits_role">Estudiante de economía</string>
+    <string name="credits_phone">04120891034</string>
+    <string name="credits_instagram">Instagram: Sunvchanghe</string>
 </resources>

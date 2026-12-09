@@ -62,6 +62,7 @@ import com.example.math.BootcampCurriculum
 import com.example.math.BootcampRoute
 import com.example.math.SubSkill
 import com.example.math.TopicModule
+import com.example.ui.components.CreditsCard
 import com.example.ui.theme.CyberBg
 import com.example.ui.theme.CyberBorder
 import com.example.ui.theme.CyberSurface
@@ -394,6 +395,11 @@ fun DashboardScreen(
                         )
                     }
                 }
+            }
+
+            // 6. Developer Credits
+            item {
+                CreditsCard()
             }
         }
     }
