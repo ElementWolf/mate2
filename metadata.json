@@ -1,0 +1,6 @@
+{
+  "name": "Cálculo Pro",
+  "description": "Entrenador gamificado de Cálculo Multivariable: dominios, límites en (0,0) y derivadas parciales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
